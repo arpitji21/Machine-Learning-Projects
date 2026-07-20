@@ -1,0 +1,6 @@
+t20-score-predictor/data/
+*.csv
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
